@@ -1,0 +1,113 @@
+/* [project]/Desktop/Losowanie prezentów/app/globals.css [app-client] (css) */
+body {
+  color: #fff9f4;
+  background-color: #0000;
+  background-image: url("/snow-bg.png"), linear-gradient(#d00000, #8d0000);
+  background-position: 0 0, 0 0;
+  background-repeat: repeat, repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-origin: padding-box, padding-box;
+  background-clip: border-box, border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Segoe UI, sans-serif;
+}
+
+main {
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  background: #ffffff26;
+  border: 2px solid #ffffff4d;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px #00000040;
+}
+
+.santa-decoration {
+  z-index: 10;
+  filter: drop-shadow(0 4px 8px #0006);
+  width: 500px;
+  height: auto;
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+}
+
+.tree-decoration {
+  z-index: 10;
+  filter: drop-shadow(0 4px 8px #0006);
+  width: 500px;
+  height: auto;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+@media (max-width: 768px) {
+  .santa-decoration, .tree-decoration {
+    display: none;
+  }
+}
+
+.logo {
+  filter: drop-shadow(0 0 5px #fff0d2e6);
+  width: 150px;
+  height: auto;
+  margin: 0 auto 15px;
+  display: block;
+}
+
+h1 {
+  text-align: center;
+  color: #ffe8d6;
+  text-shadow: 0 0 6px #fff0d2cc;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+input[type="email"] {
+  color: #333;
+  background: #ffffffd9;
+  border: 1px solid #ffe8d6;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #007f3a;
+  border: none;
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 10px 18px;
+  font-weight: bold;
+  transition: all .2s;
+  box-shadow: 0 3px 6px #0000004d;
+}
+
+button:hover {
+  background: #00994a;
+  transform: scale(1.04);
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+section {
+  background: #ffffff1a;
+  border: 1px solid #ffffff4d;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 12px;
+}
+
+/*# sourceMappingURL=Desktop_Losowanie%20prezent%C3%B3w_app_globals_5f378843.css.map*/

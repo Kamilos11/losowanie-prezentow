@@ -1,0 +1,23 @@
+[00:00:01.651] Server  LOG      ✓ Ready in 1118ms
+[00:00:05.223] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:43.764] Server  LOG      ✓ Compiled in 5ms
+[00:03:20.870] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/company-logo.png" "received" null
+[00:04:35.392] Browser WARN    Image with src "/christmas-tree.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:04:36.847] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/company-logo.png" "received" null
+[00:04:36.879] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:37.117] Browser WARN    Image with src "/christmas-tree.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:04:39.442] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/company-logo.png" "received" null
+[00:04:39.520] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:28.138] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/company-logo.png" "received" null
+[00:05:28.231] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:37.569] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:37.570] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/company-logo.png" "received" null
+[00:07:25.701] Server  LOG      ✓ Compiled in 6ms
+[00:07:28.907] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:40.211] Server  LOG      ✓ Compiled in 6ms
+[00:07:51.584] Server  LOG      ✓ Compiled in 7ms
+[00:07:55.216] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:55.856] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:16.147] Server  LOG      ✓ Compiled in 3ms
